@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sladkiygramm 🍬 — бесплатный мессенджер прямо в браузере</title>
+<meta name="description" content="🍬 Чаты, группы, видеозвонки, истории и стикеры — без установки и без номера телефона. Придумай ник и общайся за 5 секунд. Бесплатно, на телефоне и компьютере.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://spirtiii.github.io/">
+<meta name="application-name" content="Sladkiygramm">
+<meta name="theme-color" content="#1a1033">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sladkiygramm">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://spirtiii.github.io/">
+<meta property="og:title" content="Sladkiygramm — сладкий мессенджер 🍬">
+<meta property="og:description" content="Чаты, группы, видеозвонки, истории, стикеры и опросы прямо в браузере. Без установки и без номера телефона.">
+<meta property="og:image" content="https://spirtiii.github.io/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://spirtiii.github.io/og-image.jpg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Sladkiygramm","alternateName":["Сладкийграмм","Sladkiy gramm"],"url":"https://spirtiii.github.io/","inLanguage":"ru"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Sladkiygramm","url":"https://spirtiii.github.io/Sladkiygramm3.6/","applicationCategory":"CommunicationApplication","operatingSystem":"Any (web browser)","image":"https://spirtiii.github.io/og-image.jpg","description":"Бесплатный веб-мессенджер: чаты, группы и каналы, видеозвонки, голосовые, истории, стикеры и опросы. Без установки и без номера телефона.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Нужно ли что-то скачивать?","acceptedAnswer":{"@type":"Answer","text":"Нет. Sladkiygramm работает прямо в браузере на телефоне и компьютере. При желании его можно добавить на главный экран как приложение."}},
+{"@type":"Question","name":"Нужен ли номер телефона?","acceptedAnswer":{"@type":"Answer","text":"Нет. Достаточно придумать ник. Можно также входить через Google."}},
+{"@type":"Question","name":"Это бесплатно?","acceptedAnswer":{"@type":"Answer","text":"Да, Sladkiygramm полностью бесплатный."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#140c28;--bg2:#22113f;--text:#fff;--sec:rgba(255,255,255,.72);--card:rgba(255,255,255,.07);--line:rgba(255,255,255,.14);--pink:#ff5fa2;--peach:#ff9f5a;--violet:#7b5cff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:Montserrat,system-ui,sans-serif;color:var(--text);background:var(--bg);overflow-x:clip;-webkit-font-smoothing:antialiased}
+.bgfx{position:fixed;inset:0;z-index:-1;background:
+ radial-gradient(60vw 50vw at 10% 0%,#ff6fa655,transparent 60%),
+ radial-gradient(50vw 45vw at 100% 30%,#7b5cff55,transparent 60%),
+ radial-gradient(60vw 50vw at 60% 100%,#ffb86b33,transparent 60%),
+ linear-gradient(170deg,var(--bg),var(--bg2))}
+.bgfx::after{content:"";position:absolute;inset:0;background-image:radial-gradient(#ffffff1a 1px,transparent 1px);background-size:28px 28px;mask-image:linear-gradient(#000,transparent 80%)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:22px;letter-spacing:-.5px}
+.brand img{width:42px;height:42px;border-radius:12px;box-shadow:0 6px 18px #0006}
+.nav-cta{padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);font-weight:700;font-size:14px;transition:background .2s}
+.nav-cta:hover{background:var(--card)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:40px 0 80px}
+.badge{display:inline-flex;gap:8px;align-items:center;padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:13px;font-weight:700;margin-bottom:22px}
+.badge i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px #3ddc8433}
+h1{font-size:clamp(44px,7vw,84px);font-weight:900;line-height:1;letter-spacing:-2.5px}
+h1 span{background:linear-gradient(90deg,#ff8cc0,#ffc58b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--sec);line-height:1.55;margin:24px 0 32px;max-width:520px;font-weight:500}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.cta{display:inline-flex;align-items:center;gap:10px;padding:18px 30px;border-radius:999px;background:linear-gradient(90deg,var(--pink),var(--peach));font-weight:800;font-size:18px;box-shadow:0 14px 34px #ff5fa255;transition:transform .2s,box-shadow .2s}
+.cta:hover{transform:translateY(-2px);box-shadow:0 18px 40px #ff5fa277}
+.cta svg{width:20px;height:20px}
+.ghost{padding:16px 22px;border-radius:999px;font-weight:700;color:var(--sec)}
+.ghost:hover{color:#fff}
+.trust{display:flex;gap:20px;margin-top:30px;color:var(--sec);font-size:14px;font-weight:600;flex-wrap:wrap}
+.trust b{color:#fff}
+.phones{position:relative;height:620px}
+.phone{position:absolute;width:290px;border-radius:44px;padding:10px;background:#0b0816;box-shadow:0 40px 80px #000a,0 0 0 1.5px #ffffff22}
+.phone img{display:block;width:100%;border-radius:35px}
+.p1{left:10px;top:30px;transform:rotate(-6deg);animation:float1 7s ease-in-out infinite}
+.p2{right:0;top:0;transform:rotate(5deg);animation:float2 8s ease-in-out infinite}
+@keyframes float1{50%{transform:rotate(-6deg) translateY(-14px)}}
+@keyframes float2{50%{transform:rotate(5deg) translateY(12px)}}
+.candy{position:absolute;font-size:64px;filter:drop-shadow(0 10px 18px #0007);animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+section{padding:70px 0}
+h2{font-size:clamp(30px,4vw,46px);font-weight:900;letter-spacing:-1.2px;text-align:center}
+.sub{color:var(--sec);text-align:center;margin:12px auto 44px;max-width:560px;line-height:1.5;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{padding:26px;border-radius:26px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(12px);transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:#ff8cc077}
+.card .ic{font-size:34px;margin-bottom:14px}
+.card h3{font-size:19px;font-weight:800;margin-bottom:8px}
+.card p{color:var(--sec);line-height:1.5;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.step{padding:26px;border-radius:26px;background:linear-gradient(160deg,#ff6fa622,#7b5cff1c);border:1px solid var(--line)}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--pink),var(--peach));font-weight:900;font-size:20px;margin-bottom:14px}
+.step h3{font-size:19px;margin-bottom:6px}
+.step p{color:var(--sec);line-height:1.5}
+.faq{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+details{padding:20px 22px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font-size:24px;line-height:1;transition:transform .2s;color:#ff8cc0}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--sec);line-height:1.6;margin-top:12px}
+.final{text-align:center;padding:70px 24px;border-radius:36px;background:linear-gradient(135deg,#ff5fa233,#7b5cff33);border:1px solid var(--line)}
+.final h2{margin-bottom:14px}
+.final .cta{margin-top:18px}
+footer{padding:40px 0 50px;text-align:center;color:var(--sec);font-size:14px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:900px){
+ .hero{grid-template-columns:1fr;text-align:center;padding-top:20px}
+ .lead{margin-left:auto;margin-right:auto}
+ .ctas,.trust{justify-content:center}
+ .phones{height:480px;max-width:420px;margin:0 auto;width:100%}
+ .phone{width:220px;border-radius:36px}
+ .phone img{border-radius:28px}
+ .grid,.steps{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+ .grid,.steps{grid-template-columns:1fr}
+ .phones{height:420px}
+ .phone{width:190px}
+ .p1{left:0}
+ .phones{overflow:hidden;padding-top:10px;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+ .nav-cta{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="bgfx" aria-hidden="true"></div>
+<div class="wrap">
+ <nav>
+  <a class="brand" href="/"><img src="/apple-touch-icon.png" alt="" width="42" height="42">Sladkiygramm</a>
+  <a class="nav-cta" href="/Sladkiygramm3.6/">Открыть мессенджер →</a>
+ </nav>
+
+ <header class="hero">
+  <div>
+   <div class="badge"><i></i>Бесплатно · без номера телефона</div>
+   <h1>Сладкий<br><span>мессенджер</span><br>в браузере</h1>
+   <p class="lead">Чаты, группы, видеозвонки, истории и стикеры — без установки. Придумай ник и начни общаться за 5 секунд. Работает на телефоне и компьютере.</p>
+   <div class="ctas">
+    <a class="cta" href="/Sladkiygramm3.6/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Начать общаться</a>
+    <a class="ghost" href="#features">Что умеет ↓</a>
+   </div>
+   <div class="trust"><span>⚡ <b>0 МБ</b> скачивать</span><span>🌍 <b>3 языка</b></span><span>🎨 <b>Material You</b></span></div>
+  </div>
+  <div class="phones" aria-hidden="true">
+   <div class="phone p1"><img src="/shot-liquid.jpg" alt="" width="400" height="820"></div>
+   <div class="phone p2"><img src="/shot-material.jpg" alt="" width="400" height="820"></div>
+   <div class="candy" style="left:22%;top:-20px">🍬</div>
+  </div>
+ </header>
+</div>
+
+<section id="features">
+ <div class="wrap">
+  <h2 class="reveal">Всё, что нужно для общения</h2>
+  <p class="sub reveal">Как большой мессенджер, только сладкий и прямо во вкладке браузера.</p>
+  <div class="grid">
+   <article class="card reveal"><div class="ic">💬</div><h3>Чаты, группы, каналы</h3><p>Личные переписки, группы со ссылками-приглашениями и каналы для своих подписчиков.</p></article>
+   <article class="card reveal"><div class="ic">📹</div><h3>Видеозвонки</h3><p>Звонки один на один и групповые звонки до 8 человек — прямо из браузера.</p></article>
+   <article class="card reveal"><div class="ic">🎙️</div><h3>Голосовые и кружки</h3><p>Голосовые с волной и ускорением 2x, видеокружки, фото, видео и файлы.</p></article>
+   <article class="card reveal"><div class="ic">🍭</div><h3>Стикеры и опросы</h3><p>Анимированные стикеры, эмодзи, опросы с живыми результатами и реакции.</p></article>
+   <article class="card reveal"><div class="ic">⏳</div><h3>Истории</h3><p>Истории на 24 часа с просмотрами и ответами. Папки чатов со свайпом.</p></article>
+   <article class="card reveal"><div class="ic">🕶️</div><h3>Исчезающие и отложенные</h3><p>Сообщения, которые исчезают сами, отправка по расписанию и напоминания.</p></article>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2 class="reveal">Как начать</h2>
+  <p class="sub reveal">Никаких СМС, кодов из почты и загрузок.</p>
+  <div class="steps">
+   <div class="step reveal"><h3>Открой сайт</h3><p>Нажми «Начать общаться» — мессенджер откроется прямо в браузере.</p></div>
+   <div class="step reveal"><h3>Придумай ник</h3><p>Любой ник на английском. Или войди через Google.</p></div>
+   <div class="step reveal"><h3>Позови друзей</h3><p>В настройках есть личная ссылка: друг откроет её и сразу попадёт в чат с тобой.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2 class="reveal">Частые вопросы</h2>
+  <p class="sub reveal">&nbsp;</p>
+  <div class="faq">
+   <details class="reveal"><summary>Нужно ли что-то скачивать?</summary><p>Нет. Sladkiygramm работает прямо в браузере на телефоне и компьютере. При желании его можно добавить на главный экран — он будет открываться как обычное приложение.</p></details>
+   <details class="reveal"><summary>Нужен ли номер телефона?</summary><p>Нет. Достаточно придумать ник. Для быстрого входа можно подключить Google.</p></details>
+   <details class="reveal"><summary>Это бесплатно?</summary><p>Да, полностью бесплатно.</p></details>
+   <details class="reveal"><summary>Как войти с другого устройства?</summary><p>Введи свой ник и код доступа из профиля — или просто нажми «Войти через Google», если подключил его в настройках.</p></details>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="final reveal">
+   <h2>Попробуй прямо сейчас 🍬</h2>
+   <p class="sub" style="margin-bottom:0">Это займёт меньше минуты.</p>
+   <a class="cta" href="/Sladkiygramm3.6/">Открыть Sladkiygramm</a>
+  </div>
+ </div>
+</section>
+
+<footer>© 2026 Sladkiygramm · сладкий мессенджер в браузере</footer>
+
+<script>
+(function(){
+ var els=document.querySelectorAll('.reveal');
+ if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+ var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{rootMargin:'0px 0px -8% 0px'});
+ els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
